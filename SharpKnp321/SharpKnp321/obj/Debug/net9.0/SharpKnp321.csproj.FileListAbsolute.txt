@@ -1,0 +1,14 @@
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/bin/Debug/net9.0/SharpKnp321
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/bin/Debug/net9.0/SharpKnp321.deps.json
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/bin/Debug/net9.0/SharpKnp321.runtimeconfig.json
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/bin/Debug/net9.0/SharpKnp321.dll
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/bin/Debug/net9.0/SharpKnp321.pdb
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.AssemblyInfoInputs.cache
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.AssemblyInfo.cs
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.csproj.CoreCompileInputs.cache
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.dll
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/refint/SharpKnp321.dll
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.pdb
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/SharpKnp321.genruntimeconfig.cache
+/Users/viraskurenko/Desktop/SharpKnp321/SharpKnp321/obj/Debug/net9.0/ref/SharpKnp321.dll
